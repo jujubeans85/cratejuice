@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101012">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Card Press · Crate Juice</title>
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/cards.css">
+<script src="/cards.js" defer></script>
+</head>
+<body class="press">
+<header class="press-bar"><a href="/" aria-label="Crate Juice home">↖ &nbsp;CRATE JUICE</a><span id="edition">CARD PRESS</span></header>
+<main id="studio" hidden>
+  <div class="sheet">
+    <article class="sleeve" aria-label="Record sleeve">
+      <div class="rim"><b>CRATE JUICE</b><span>STEREO &nbsp;◉◉</span></div>
+      <div class="dedication"><strong id="title"></strong></div>
+      <div class="band" aria-hidden="true"><div class="disc"><div class="centre"><span>CRATE</span><i></i><span>JUICE</span></div></div></div>
+      <div class="message"><p id="note"></p></div>
+      <div class="rim signature"><span id="credit"></span><span>45 RPM</span></div>
+    </article>
+  </div>
+  <section class="desk" id="maker" hidden>
+    <h1 id="heading"></h1>
+    <form id="composer" autocomplete="off">
+      <label>For<input id="to" type="text" maxlength="24" spellcheck="false" placeholder="Name"></label>
+      <label>Note<textarea id="words" rows="3" maxlength="110" placeholder="A few words for the sleeve"></textarea></label>
+      <label>From<input id="from" type="text" maxlength="24" spellcheck="false" placeholder="Your name"></label>
+      <fieldset><legend>Label colour</legend>
+        <label><input type="radio" name="colour" value="orange" checked> Tangerine</label>
+        <label><input type="radio" name="colour" value="lilac"> Lilac</label>
+      </fieldset>
+      <button class="primary" id="action"></button>
+      <p id="explain"></p>
+      <div id="result" hidden>
+        <label>Gift link<input readonly id="gift-url" type="text"></label>
+        <div class="actions"><button type="button" id="copy">Copy link</button><button type="button" id="share" hidden>Share</button><a id="preview" target="_blank" rel="noopener noreferrer">Preview ↗</a></div>
+        <p role="status" id="status"></p>
+      </div>
+    </form>
+  </section>
+  <section class="desk" id="recipient" hidden>
+    <button id="reveal" class="primary" aria-expanded="false" aria-controls="album">Open your gift &nbsp;↗</button>
+    <div id="album" hidden>
+      <a href="/listen/"><span>SIDE A · FOUR TRACKS</span>Juice J FM ↗</a>
+      <a href="/watch/"><span>SIDE B · SHORT FILM</span>Little Buddy ↗</a>
+      <button id="save">Print this sleeve</button>
+    </div>
+  </section>
+</main>
+<p id="invalid" hidden>This gift link looks incomplete. Ask the sender for the full link.</p>
+<noscript>Turn on JavaScript to open Card Press.</noscript>
+</body>
+</html>

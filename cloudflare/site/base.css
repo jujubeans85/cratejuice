@@ -1,0 +1,8 @@
+@font-face{font-family:Crate;src:url(/os/fonts/SpaceGrotesk_400Regular.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Crate;src:url(/os/fonts/SpaceGrotesk_700Bold.woff) format('woff');font-weight:700 950;font-display:swap}
+@font-face{font-family:Label;src:url(/os/fonts/DMMono_400Regular.woff) format('woff');font-display:swap}
+:root{--sans:Crate,system-ui,sans-serif;--mono:Label,ui-monospace,monospace;--ink:#101012;--paper:#fff6df;--orange:#ff572f;--lilac:#bfa6ff;color-scheme:dark}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans)}
+a{color:inherit}a,button,input,textarea{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--lilac);outline-offset:5px}
+::selection{background:var(--lilac);color:var(--ink)}
